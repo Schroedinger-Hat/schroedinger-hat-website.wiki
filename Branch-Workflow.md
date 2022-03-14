@@ -6,7 +6,6 @@ If you want to contribute to this repository you need to respect the following b
 1. main
 2. feature/branch
 3. bugfix/branch
-4. hotfix/branch
 
 ### MAIN BRANCH:
 This branch includes only the stable version of the app. So this will be the container generate by all merges from all branches.
@@ -15,7 +14,7 @@ This branch includes only the stable version of the app. So this will be the con
 Use feature branch only for new integration, functionality or implementation.
 
 ### BUGFIX/BRANCH:
-Use this branch only if there si some bug or regression to fix.
+Use this branch only if there is a bug or regression to fix.
 
 ### HOTFIX/BRANCH:
 Use this branch only for easy and fast fix, like typos or similar.
