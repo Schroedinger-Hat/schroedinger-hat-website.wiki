@@ -1,4 +1,4 @@
-FOR THE SCHRDINGER-HAT TEAM:
+FOR THE SCHRODINGER-HAT TEAM:
 
 If you want to contribute to this repository you need to respect the following branches guidelines
 
