@@ -15,6 +15,3 @@ Use feature branch only for new integration, functionality or implementation.
 
 ### BUGFIX/BRANCH:
 Use this branch only if there is a bug or regression to fix.
-
-### HOTFIX/BRANCH:
-Use this branch only for easy and fast fix, like typos or similar.
